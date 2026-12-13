@@ -91,7 +91,7 @@ npm install
 ├── docs/matriz-de-pruebas.md # generada automáticamente (versionada)
 ├── scripts/generate-test-matrix.ts
 ├── cypress.config.ts         # config + evento after:run que vuelca resultados
-├── conclusiones.md           # hallazgos
+├── conclusions.md            # hallazgos
 └── .test-results/            # JSON temporales (ignorados por git)
 ```
 
@@ -147,6 +147,10 @@ Los videos y capturas **no se versionan** en el repositorio (están en `.gitigno
 
 - Las pruebas dependen de sitios públicos de terceros; un cambio o caída externa puede romperlas.
 - La API de PetStore es compartida y sus datos son visibles para todos; las mascotas de prueba se eliminan al final.
-- Los casos negativos de API y el de carrito vacío **documentan el comportamiento real**, que difiere de la documentación Swagger (ver `conclusiones.md`); si el servicio se corrige, esas aserciones deberán actualizarse en los fixtures.
+- Los casos negativos de API y el de carrito vacío **documentan el comportamiento real**, que difiere de la documentación Swagger (ver `conclusions.md`); si el servicio se corrige, esas aserciones deberán actualizarse en los fixtures.
 - El historial de la matriz no se versiona.
 - Decisión menor: los mensajes de los títulos de los tests están en español y los usuarios de login negativo se guardan en `users.json` para no crear fixtures adicionales a los pedidos.
+
+## 11. Conclusiones
+
+Los hallazgos y conclusiones de la ejecución (diferencias entre el comportamiento real y la documentación, casos observados, etc.) están en [`conclusions.md`](conclusions.md).
