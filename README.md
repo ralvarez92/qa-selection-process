@@ -7,8 +7,6 @@ Proyecto único de automatización con **Cypress y TypeScript** que contiene dos
 
 Después de cada ejecución se regenera automáticamente la [matriz de pruebas](docs/matriz-de-pruebas.md).
 
-> **Repositorio:** `https://github.com/ralvarez92/qa-selection-process/tree/main`
-
 ---
 
 ## 1. Por qué se eligieron estas opciones
