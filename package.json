@@ -1,0 +1,32 @@
+{
+  "name": "qa-selection-process",
+  "version": "1.0.0",
+  "description": "Cypress + TypeScript: E2E SauceDemo y API PetStore",
+  "scripts": {
+    "cy:open": "cypress open",
+    "test:e2e": "cypress run --spec \"cypress/e2e/saucedemo/**/*.cy.ts\"",
+    "test:api": "cypress run --spec \"cypress/e2e/api/**/*.cy.ts\"",
+    "test:all": "cypress run",
+    "matrix": "tsx scripts/generate-test-matrix.ts",
+    "lint": "eslint . && prettier --check .",
+    "format": "prettier --write .",
+    "typecheck": "tsc --noEmit"
+  },
+  "type": "commonjs",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@faker-js/faker": "^10.6.0",
+    "@types/node": "^26.6.12",
+    "cypress": "^16.5.1",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "prettier": "^3.10.2",
+    "tsx": "^4.23.16",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.75.0"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "caseId": "E2E-011",
+    "name": "checkout sin nombre muestra error",
+    "emptyField": "firstName",
+    "expectedMessage": "Error: First Name is required"
+  },
+  {
+    "caseId": "E2E-012",
+    "name": "checkout sin apellido muestra error",
+    "emptyField": "lastName",
+    "expectedMessage": "Error: Last Name is required"
+  },
+  {
+    "caseId": "E2E-013",
+    "name": "checkout sin codigo postal muestra error",
+    "emptyField": "postalCode",
+    "expectedMessage": "Error: Postal Code is required"
+  }
+]

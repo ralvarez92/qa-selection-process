@@ -1,0 +1,6 @@
+{
+  "purchase": [
+    { "name": "Sauce Labs Backpack", "slug": "sauce-labs-backpack", "price": 29.99 },
+    { "name": "Sauce Labs Bike Light", "slug": "sauce-labs-bike-light", "price": 9.99 }
+  ]
+}
