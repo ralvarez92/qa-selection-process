@@ -1,0 +1,57 @@
+[
+  {
+    "caseId": "API-006",
+    "name": "GET con ID inexistente",
+    "method": "GET",
+    "path": "/pet/{missingId}",
+    "expectedStatus": 404,
+    "swaggerStatus": 404,
+    "expectedMessage": "Pet not found"
+  },
+  {
+    "caseId": "API-007",
+    "name": "GET con ID no numerico",
+    "method": "GET",
+    "path": "/pet/abc",
+    "expectedStatus": 404,
+    "swaggerStatus": 400,
+    "expectedMessage": "java.lang.NumberFormatException: For input string: \"abc\""
+  },
+  {
+    "caseId": "API-008",
+    "name": "POST con tipos incorrectos (id texto, name numerico)",
+    "method": "POST",
+    "path": "/pet",
+    "body": { "id": "abc", "name": 12345, "photoUrls": "not-an-array" },
+    "expectedStatus": 500,
+    "swaggerStatus": 405,
+    "expectedMessage": "something bad happened"
+  },
+  {
+    "caseId": "API-009",
+    "name": "POST con cuerpo generado por PetMother.invalid()",
+    "method": "POST",
+    "path": "/pet",
+    "bodyMother": "invalid",
+    "expectedStatus": 500,
+    "swaggerStatus": 405,
+    "expectedMessage": "something bad happened"
+  },
+  {
+    "caseId": "API-010",
+    "name": "GET findByStatus con estatus no valido",
+    "method": "GET",
+    "path": "/pet/findByStatus?status=not_a_status",
+    "expectedStatus": 200,
+    "swaggerStatus": 400,
+    "expectedBody": []
+  },
+  {
+    "caseId": "API-011",
+    "name": "DELETE de una mascota ya eliminada",
+    "method": "DELETE",
+    "path": "/pet/{deletedId}",
+    "expectedStatus": 404,
+    "swaggerStatus": 404
+  }
+]
