@@ -7,7 +7,7 @@ Proyecto único de automatización con **Cypress y TypeScript** que contiene dos
 
 Después de cada ejecución se regenera automáticamente la [matriz de pruebas](docs/matriz-de-pruebas.md).
 
-> **Repositorio:** `<COMPLETAR: URL del repositorio público en GitHub/GitLab>`
+> **Repositorio:** `https://github.com/ralvarez92/qa-selection-process/tree/main`
 
 ---
 
