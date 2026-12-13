@@ -7,6 +7,7 @@ Proyecto único de automatización con **Cypress y TypeScript** que contiene dos
 
 Después de cada ejecución se regenera automáticamente la [matriz de pruebas](docs/matriz-de-pruebas.md).
 
+
 ---
 
 ## 1. Por qué se eligieron estas opciones
